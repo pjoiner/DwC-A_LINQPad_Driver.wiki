@@ -4,9 +4,9 @@ DwC-A_LINQPad_Driver is a dynamic data context LINQPad Driver for Darwin Core Ar
 
 # Download
 
-To obtain LINQPad go to (https://www.linqpad.net/).
+[![](https://img.shields.io/badge/LINQPad-Download-blue.svg)](https://www.linqpad.net/) LINQPad website.  The .NET Programmer's Playground.
 
-[![GitHub (pre-)release](https://img.shields.io/badge/release-latest-brightgreen.svg)](https://GitHub.com/pjoiner/DwC-A_LINQPad_Driver/releases/latest) Download the latest release of the driver for manual installation into LINQPad.
+[![GitHub (pre-)release](https://img.shields.io/badge/Release-Latest-brightgreen.svg?logo=windows)](https://GitHub.com/pjoiner/DwC-A_LINQPad_Driver/releases/latest) Download the latest release of the driver for manual installation into LINQPad.
 
 # Installation
 After downloading the driver install as follows.
