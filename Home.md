@@ -14,3 +14,9 @@ After downloading the driver install as follows.
 * Click **Add Connection**
 * Click **View More Drivers...**
 * Click the **Browse...** button and select the downloaded DwC-A_Driver.lpx file.
+# Usage
+To start using the DwC-A LINQPad Driver.
+* Start LINQPad
+* Click **Add Connection**
+* Select the **Darwin Core Archive Driver**
+* When the file open dialog appears select the Darwin Core Archive zip file you wish to query
