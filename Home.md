@@ -22,3 +22,9 @@ To start using the DwC-A LINQPad Driver.
 * When the file open dialog appears select the Darwin Core Archive zip file you wish to query
 
 ![Choose the Data Context Driver](https://github.com/pjoiner/DwC-A_LINQPad_Driver/blob/assets/images/ChooseDataContextDriver.PNG?raw=true)
+
+# Query
+Archive files and fields are displayed along with the name of the archive file being queried as shown below.
+
+![Example Query](https://github.com/pjoiner/DwC-A_LINQPad_Driver/blob/assets/images/LINQPad_Window.PNG?raw=true)
+
