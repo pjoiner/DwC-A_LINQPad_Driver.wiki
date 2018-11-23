@@ -20,4 +20,4 @@ To start using the DwC-A LINQPad Driver.
 * Click **Add Connection**
 * Select the **Darwin Core Archive Driver**
 * When the file open dialog appears select the Darwin Core Archive zip file you wish to query
-![Choose the Data Context Driver](../images/ChooseDataContextDriver.PNG)
+![Choose the Data Context Driver](../assets/images/ChooseDataContextDriver.PNG?raw=true)
